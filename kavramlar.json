@@ -1,1 +1,122 @@
-
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını bilgisayarların ağ üzerinde birbirini bulmasını sağlayan sayısal IP adreslerine çeviren sistemdir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazıldığında önce alan adının IP adresinin sorgulanması."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun istemciden gelen HTTP isteğine verdiği yanıtın sonucunu üç basamaklı kodlarla bildiren standarttır.",
+    "ornek": "İstek başarılı olduğunda 200 OK, kaynak bulunamadığında 404 Not Found dönmesi."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "İstemci ile sunucu arasındaki trafiği şifreleyerek veri gizliliğini ve bütünlüğünü koruyan güvenli protokoldür.",
+    "ornek": "Adres çubuğunda kilit simgesiyle şifreli bağlantı üzerinden veri gönderilmesi."
+  },
+  {
+    "id": 4,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir yazılım projesinin kaynak dosyalarını ve zaman içindeki değişiklik geçmişini tutan çalışma veya barındırma alanıdır.",
+    "ornek": "Ödev dosyalarının tutulduğu bmh231-sozluk GitHub deposu."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Dosyalarda yapılan değişikliklerin açıklayıcı bir mesajla sürüm geçmişine kalıcı kayıt olarak eklenmesidir.",
+    "ornek": "README.md veya kavramlar.json eklendikten sonra değişiklik mesajıyla kayıt oluşturmak."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa öğelerinin yalnızca görünümünü değil, belgedeki yapısal anlamını da açıkça ifade eden etiket kullanımıdır.",
+    "ornek": "Üst kısım için header, ana içerik için main, alt kısım için footer etiketi kullanmak."
+  },
+  {
+    "id": 7,
+    "terim": "CSS Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "Her HTML öğesinin kapladığı alanı içerik, iç boşluk, kenarlık ve dış boşluk katmanları üzerinden hesaplayan modeldir.",
+    "ornek": "Kart kenarlığı ile yazı arasına padding, kartlar arasına margin vermek."
+  },
+  {
+    "id": 8,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir eksende hizalamayı ve aralarındaki alanı esnek biçimde paylaştırmayı sağlayan CSS düzenidir.",
+    "ornek": "Menü çubuğundaki bağlantıları tek satırda yatay olarak hizalamak."
+  },
+  {
+    "id": 9,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini ağaç yapısında nesnelere dönüştürerek JavaScript ile okunabilir ve güncellenebilir kılan arayüzdür.",
+    "ornek": "Bir olaya bağlı olarak sayfadaki bir metin düğümünün JavaScript ile değiştirilmesi."
+  },
+  {
+    "id": 10,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Belirli bir öğede tıklama, klavye girişi veya form gönderimi gerçekleştiğinde tanımlanan işlevi tetikleyen yapıdır.",
+    "ornek": "Arama kutusuna yazıldıkça terimleri süzmek için input olayı dinlemek."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Anahtar-değer çiftleri ve dizilerden oluşan, sistemler arası veri taşımada yaygın kullanılan hafif metin formatıdır.",
+    "ornek": "Kavram kayıtlarını id, terim, hafta, tanim ve ornek alanlarıyla dizi halinde saklamak."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıdan ağ üzerinden asenkron HTTP istekleri atıp gelen yanıtı işlemeye yarayan modern JavaScript arayüzüdür.",
+    "ornek": "kavramlar.json dosyasını çekip sayfadaki kavram kartlarını oluşturmak."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Ağ veya veri bekleme işlemleri sürerken ana program akışının bloklanmadan çalışmaya devam etmesini sağlayan yaklaşımdır.",
+    "ornek": "Veri isteği yanıtlanırken arayüzün donmadan etkileşime açık kalması."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen Tabanlı Mimari",
+    "ingilizce": "Component-Based Architecture",
+    "hafta": 9,
+    "tanim": "Arayüzü kendi görünüm ve davranışına sahip bağımsız, yeniden kullanılabilir parçalara bölerek kurgulama yaklaşımıdır.",
+    "ornek": "Her kavram kartını ayrı bir arayüz bileşeni olarak tasarlamak."
+  },
+  {
+    "id": 15,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "İlk yüklemeden sonra kullanıcı etkileşimlerinde tüm sayfa yerine gerekli veriyi çekip arayüzü dinamik güncelleyen web uygulamasıdır.",
+    "ornek": "Arama ve hafta filtresi değiştiğinde sayfanın tamamen yeniden yüklenmemesi."
+  }
+]
