@@ -1,1 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü - Harun Ziya Cırık</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-baslik">
+    <div class="kapsayici">
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <p class="aciklama">Web Programlama dersi boyunca işlenen temel kavramları sade tanımlar ve örneklerle bir araya getiren sözlük çalışması.</p>
+      <p class="yazar">Hazırlayan: <strong>Harun Ziya Cırık</strong></p>
+    </div>
+  </header>
 
+  <section class="arac-cubugu-alani" aria-label="Arama ve hafta filtreleri">
+    <div class="kapsayici arac-cubugu">
+      <div class="arama-grubu">
+        <label for="kavram-arama">Kavram Ara:</label>
+        <input type="search" id="kavram-arama" name="q" placeholder="Örn: DNS, Flexbox, SSR...">
+      </div>
+
+      <nav class="hafta-dugmeleri" aria-label="Hafta seçimi">
+        <button type="button" class="hafta-btn aktif">Tümü</button>
+        <button type="button" class="hafta-btn">Hafta 3</button>
+        <button type="button" class="hafta-btn">Hafta 4</button>
+        <button type="button" class="hafta-btn">Hafta 5</button>
+        <button type="button" class="hafta-btn">Hafta 6</button>
+        <button type="button" class="hafta-btn">Hafta 7</button>
+        <button type="button" class="hafta-btn">Hafta 9</button>
+        <button type="button" class="hafta-btn">Hafta 10</button>
+        <button type="button" class="hafta-btn">Hafta 11</button>
+      </nav>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <section class="kart-listesi" aria-label="Kavram kartları">
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+          <p class="etiket">Hafta 3</p>
+        </div>
+        <p class="tanim">Alan adlarını bilgisayarların ağ üzerinde birbirini bulmasını sağlayan sayısal IP adreslerine dönüştüren dağıtık rehber sistemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazıldığında arka planda ilgili sunucunun IP adresinin sorgulanması.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+          <p class="etiket">Hafta 5</p>
+        </div>
+        <p class="tanim">Sayfadaki içeriğin yalnızca görünümünü değil, anlamını ve yapısal görevini de hem tarayıcıya hem arama motorlarına açıkça bildiren etiket kullanımıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Üst menü için genel bir div yerine nav, ana gövde için main etiketi kullanmak.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
+          <p class="etiket">Hafta 5</p>
+        </div>
+        <p class="tanim">Öğeleri tek boyutlu bir eksende (yatay veya dikey) ekran boyutuna uyumlu biçimde hizalamayı ve aralarındaki boşluğu dağıtmayı kolaylaştıran CSS düzenidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Üst menüdeki logoyu sola, bağlantı linklerini sağa yaslamak.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>Fetch API <span class="ingilizce">Fetch API</span></h2>
+          <p class="etiket">Hafta 7</p>
+        </div>
+        <p class="tanim">Web tarayıcısının sayfayı tamamen yenilemeden arka planda sunucuya asenkron HTTP istekleri gönderip yanıt almasını sağlayan modern JavaScript arayüzüdür.</p>
+        <p class="ornek"><strong>Örnek:</strong> kavramlar.json dosyasını çekip kavram kartlarını dinamik oluşturmak.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+          <p class="etiket">Hafta 10</p>
+        </div>
+        <p class="tanim">Web sayfasının HTML içeriğinin tarayıcı yerine sunucu tarafında oluşturulup istemciye hazır gönderilmesini sağlayan render stratejisidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Haber veya e-ticaret sayfalarının ilk açılışta içeriği eksiksiz getirerek arama motorlarınca kolayca dizine eklenmesi.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
+          <p class="etiket">Hafta 11</p>
+        </div>
+        <p class="tanim">İstemci ile sunucu arasında standart HTTP yöntemleri (GET, POST, PUT, DELETE) kullanarak veri alışverişi yapılmasını sağlayan mimari yaklaşımdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> /api/kavramlar adresine GET isteği göndererek kayıtlı kavram listesini JSON biçiminde almak.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>BMH231 Web Programlama | Öğrenci No: 16008125089 | 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
