@@ -4,119 +4,199 @@
     "terim": "DNS",
     "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "Alan adlarını bilgisayarların ağ üzerinde birbirini bulmasını sağlayan sayısal IP adreslerine çeviren sistemdir.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazıldığında önce alan adının IP adresinin sorgulanması."
+    "tanim": "Alan adlarını bilgisayarların ağ üzerinde birbirini bulmasını sağlayan sayısal IP adreslerine dönüştüren dağıtık rehber sistemidir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazıldığında arka planda ilgili sunucunun IP adresinin sorgulanması."
   },
   {
     "id": 2,
     "terim": "HTTP Durum Kodu",
     "ingilizce": "HTTP Status Code",
     "hafta": 3,
-    "tanim": "Sunucunun istemciden gelen HTTP isteğine verdiği yanıtın sonucunu üç basamaklı kodlarla bildiren standarttır.",
-    "ornek": "İstek başarılı olduğunda 200 OK, kaynak bulunamadığında 404 Not Found dönmesi."
+    "tanim": "Sunucunun istemciden gelen HTTP isteğine verdiği yanıtın sonucunu üç basamaklı sayılarla bildiren standart koddur.",
+    "ornek": "Sayfa başarıyla yüklendiğinde 200 OK, sayfa bulunamadığında 404 Not Found dönmesi."
   },
   {
     "id": 3,
     "terim": "HTTPS",
     "ingilizce": "Hypertext Transfer Protocol Secure",
     "hafta": 3,
-    "tanim": "İstemci ile sunucu arasındaki trafiği şifreleyerek veri gizliliğini ve bütünlüğünü koruyan güvenli protokoldür.",
-    "ornek": "Adres çubuğunda kilit simgesiyle şifreli bağlantı üzerinden veri gönderilmesi."
+    "tanim": "İstemci ile sunucu arasındaki veri iletişimini TLS/SSL protokolü ile şifreleyerek üçüncü tarafların veriyi okumasını engelleyen güvenli aktarım protokolüdür.",
+    "ornek": "Bankacılık sitelerine girerken adres çubuğunda kilit simgesinin görünmesi."
   },
   {
     "id": 4,
     "terim": "Depo",
     "ingilizce": "Repository",
     "hafta": 4,
-    "tanim": "Bir yazılım projesinin kaynak dosyalarını ve zaman içindeki değişiklik geçmişini tutan çalışma veya barındırma alanıdır.",
-    "ornek": "Ödev dosyalarının tutulduğu bmh231-sozluk GitHub deposu."
+    "tanim": "Bir yazılım projesinin tüm kaynak dosyalarını ve bu dosyalarda zaman içinde yapılan değişiklik geçmişini barındıran proje alanıdır.",
+    "ornek": "Ödev dosyalarını saklamak için GitHub üzerinde açılan bmh231-sozluk deposu."
   },
   {
     "id": 5,
     "terim": "Commit",
     "ingilizce": "Commit",
     "hafta": 4,
-    "tanim": "Dosyalarda yapılan değişikliklerin açıklayıcı bir mesajla sürüm geçmişine kalıcı kayıt olarak eklenmesidir.",
-    "ornek": "README.md veya kavramlar.json eklendikten sonra değişiklik mesajıyla kayıt oluşturmak."
+    "tanim": "Proje dosyalarında yapılan değişikliklerin açıklayıcı bir mesajla yerel sürüm geçmişine kalıcı olarak kaydedilmesi işlemidir.",
+    "ornek": "README.md dosyasını düzenledikten sonra açıklayıcı bir notla kayıt noktası oluşturmak."
   },
   {
     "id": 6,
     "terim": "Semantik HTML",
     "ingilizce": "Semantic HTML",
     "hafta": 5,
-    "tanim": "Sayfa öğelerinin yalnızca görünümünü değil, belgedeki yapısal anlamını da açıkça ifade eden etiket kullanımıdır.",
-    "ornek": "Üst kısım için header, ana içerik için main, alt kısım için footer etiketi kullanmak."
+    "tanim": "Sayfadaki içeriğin yalnızca görünümünü değil, anlamını ve yapısal görevini de hem tarayıcıya hem arama motorlarına açıkça bildiren etiket kullanımıdır.",
+    "ornek": "Üst menü için genel bir div yerine nav, ana gövde için main etiketi kullanmak."
   },
   {
     "id": 7,
     "terim": "CSS Kutu Modeli",
     "ingilizce": "CSS Box Model",
     "hafta": 5,
-    "tanim": "Her HTML öğesinin kapladığı alanı içerik, iç boşluk, kenarlık ve dış boşluk katmanları üzerinden hesaplayan modeldir.",
-    "ornek": "Kart kenarlığı ile yazı arasına padding, kartlar arasına margin vermek."
+    "tanim": "HTML öğelerinin sayfada kapladığı alanı içerik, iç boşluk, kenarlık ve dış boşluk katmanlarıyla tanımlayan yerleşim modelidir.",
+    "ornek": "Bir kartın yazısı ile çerçevesi arasına padding, iki kart arasına margin vermek."
   },
   {
     "id": 8,
     "terim": "Flexbox",
     "ingilizce": "Flexible Box Layout",
     "hafta": 5,
-    "tanim": "Öğeleri tek bir eksende hizalamayı ve aralarındaki alanı esnek biçimde paylaştırmayı sağlayan CSS düzenidir.",
-    "ornek": "Menü çubuğundaki bağlantıları tek satırda yatay olarak hizalamak."
+    "tanim": "Öğeleri tek boyutlu bir eksende (yatay veya dikey) ekran boyutuna uyumlu biçimde hizalamayı ve aralarındaki boşluğu dağıtmayı kolaylaştıran CSS düzenidir.",
+    "ornek": "Üst menüdeki logoyu sola, bağlantı linklerini sağa yaslamak."
   },
   {
     "id": 9,
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "Tarayıcının HTML belgesini ağaç yapısında nesnelere dönüştürerek JavaScript ile okunabilir ve güncellenebilir kılan arayüzdür.",
-    "ornek": "Bir olaya bağlı olarak sayfadaki bir metin düğümünün JavaScript ile değiştirilmesi."
+    "tanim": "Tarayıcının HTML belgesini bellekte ağaç yapısında nesnelere dönüştürerek JavaScript ile erişilebilir ve değiştirilebilir hale getirdiği programlama arayüzüdür.",
+    "ornek": "Bir düğmeye tıklandığında sayfadaki bir başlık metninin JavaScript ile değiştirilmesi."
   },
   {
     "id": 10,
     "terim": "Olay Dinleyici",
     "ingilizce": "Event Listener",
     "hafta": 6,
-    "tanim": "Belirli bir öğede tıklama, klavye girişi veya form gönderimi gerçekleştiğinde tanımlanan işlevi tetikleyen yapıdır.",
-    "ornek": "Arama kutusuna yazıldıkça terimleri süzmek için input olayı dinlemek."
+    "tanim": "Belirli bir HTML öğesi üzerinde tıklama, tuşa basma veya form gönderme gibi bir kullanıcı etkileşimi gerçekleştiğinde tanımlı fonksiyonu çalıştıran mekanizmadır.",
+    "ornek": "Arama kutusuna her harf girildiğinde sonuçları filtreleyen input olayı."
   },
   {
     "id": 11,
     "terim": "JSON",
     "ingilizce": "JavaScript Object Notation",
     "hafta": 7,
-    "tanim": "Anahtar-değer çiftleri ve dizilerden oluşan, sistemler arası veri taşımada yaygın kullanılan hafif metin formatıdır.",
-    "ornek": "Kavram kayıtlarını id, terim, hafta, tanim ve ornek alanlarıyla dizi halinde saklamak."
+    "tanim": "İnsanlar tarafından kolayca okunabilen, anahtar-değer çiftleri ve dizilerden oluşan hafif ve standart veri değişim formatıdır.",
+    "ornek": "Sözlük kavramlarının terim, hafta ve tanım bilgilerini sunucudan tarayıcıya taşımak."
   },
   {
     "id": 12,
     "terim": "Fetch API",
     "ingilizce": "Fetch API",
     "hafta": 7,
-    "tanim": "Tarayıcıdan ağ üzerinden asenkron HTTP istekleri atıp gelen yanıtı işlemeye yarayan modern JavaScript arayüzüdür.",
-    "ornek": "kavramlar.json dosyasını çekip sayfadaki kavram kartlarını oluşturmak."
+    "tanim": "Web tarayıcısının sayfayı tamamen yenilemeden arka planda sunucuya asenkron HTTP istekleri gönderip yanıt almasını sağlayan modern JavaScript arayüzüdür.",
+    "ornek": "kavramlar.json dosyasını çekip kavram kartlarını dinamik oluşturmak."
   },
   {
     "id": 13,
     "terim": "Asenkron Programlama",
     "ingilizce": "Asynchronous Programming",
     "hafta": 7,
-    "tanim": "Ağ veya veri bekleme işlemleri sürerken ana program akışının bloklanmadan çalışmaya devam etmesini sağlayan yaklaşımdır.",
-    "ornek": "Veri isteği yanıtlanırken arayüzün donmadan etkileşime açık kalması."
+    "tanim": "Ağ isteği gibi zaman alan işlemlerin sonucunu beklerken ana program akışının kilitlenmeden diğer görevleri sürdürmesini sağlayan çalışma yaklaşımıdır.",
+    "ornek": "Sunucudan veri indirilirken kullanıcının sayfayı kaydırmaya devam edebilmesi."
   },
   {
     "id": 14,
     "terim": "Bileşen Tabanlı Mimari",
     "ingilizce": "Component-Based Architecture",
     "hafta": 9,
-    "tanim": "Arayüzü kendi görünüm ve davranışına sahip bağımsız, yeniden kullanılabilir parçalara bölerek kurgulama yaklaşımıdır.",
-    "ornek": "Her kavram kartını ayrı bir arayüz bileşeni olarak tasarlamak."
+    "tanim": "Kullanıcı arayüzünü kendi görünümüne, mantığına ve verisine sahip bağımsız ve yeniden kullanılabilir küçük parçalara bölerek geliştirme yöntemidir.",
+    "ornek": "Sözlükteki her bir terim kutusunu tek bir KavramKarti bileşeniyle üretmek."
   },
   {
     "id": 15,
     "terim": "SPA",
     "ingilizce": "Single Page Application",
     "hafta": 9,
-    "tanim": "İlk yüklemeden sonra kullanıcı etkileşimlerinde tüm sayfa yerine gerekli veriyi çekip arayüzü dinamik güncelleyen web uygulamasıdır.",
-    "ornek": "Arama ve hafta filtresi değiştiğinde sayfanın tamamen yeniden yüklenmemesi."
+    "tanim": "İlk yüklemeden sonra sayfa geçişlerinde sunucudan yeni HTML istemek yerine yalnızca gerekli veriyi çekip mevcut sayfa içeriğini dinamik güncelleyen web uygulamasıdır.",
+    "ornek": "Sekmeler arasında geçerken tarayıcı sekmesinin yeniden yüklenmemesi."
+  },
+  {
+    "id": 16,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının HTML çıktısının tarayıcı yerine sunucu tarafında oluşturulup istemciye hazır gönderilmesini sağlayan render stratejisidir.",
+    "ornek": "Haber veya ürün sayfalarının ilk açılışta içeriği eksiksiz getirerek arama motorlarınca kolayca dizine eklenmesi."
+  },
+  {
+    "id": 17,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucudan temel bir HTML iskeleti ve JavaScript dosyaları indirildikten sonra sayfa içeriğinin tarayıcıda dinamik olarak oluşturulması yöntemidir.",
+    "ornek": "Boş bir kök öğe içine JavaScript ile JSON verisinden kavram kartlarının basılması."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların her kullanıcı isteğinde değil, proje derlenirken önceden statik HTML dosyaları olarak üretilip doğrudan sunulmasıdır.",
+    "ornek": "Dokümantasyon veya blog sayfalarının derleme aşamasında hazır HTML dosyalarına dönüştürülmesi."
+  },
+  {
+    "id": 19,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucu tarafından statik HTML olarak gönderilen sayfa öğelerine tarayıcıda JavaScript olay dinleyicilerinin ve etkileşim durumlarının bağlanması sürecidir.",
+    "ornek": "İlk anda ekranda görünen bir filtre düğmesinin JavaScript yüklendikten sonra tıklanabilir hale gelmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Mevcut bir arayüz kütüphanesinin üzerine yönlendirme, SSR/SSG ve sunucu uç noktaları gibi tam yığın yetenekler ekleyen üst çatıdır.",
+    "ornek": "React tabanlı bir projede sayfa yönlendirme ve sunucu taraflı render için Next.js kullanmak."
+  },
+  {
+    "id": 21,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ile sunucu arasında standart HTTP yöntemleri (GET, POST, PUT, DELETE) kullanarak kaynak odaklı veri alışverişi sağlayan arayüz mimarisidir.",
+    "ornek": "/api/kavramlar adresine GET isteği göndererek kavram listesini JSON biçiminde almak."
+  },
+  {
+    "id": 22,
+    "terim": "Ara Katman Yazılımı",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen HTTP isteği ile son yanıt arasına girerek kimlik doğrulama, kayıt tutma veya veri doğrulama işlemlerini yürüten ara fonksiyondur.",
+    "ornek": "Yetkisiz kullanıcıların yeni kavram ekleme isteğini ana işleyiciye ulaşmadan reddetmek."
+  },
+  {
+    "id": 23,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "İlişkisel veritabanı tablolarını programlama dilindeki nesnelerle eşleştirerek doğrudan ham SQL yazmadan veritabanı işlemleri yapılmasını sağlayan araçtır.",
+    "ornek": "Veritabanındaki kavramlar tablosundan kayıtları nesne listesi olarak çekmek."
+  },
+  {
+    "id": 24,
+    "terim": "JWT",
+    "ingilizce": "JSON Web Token",
+    "hafta": 11,
+    "tanim": "Taraflar arasında kullanıcı kimliği ve yetki bilgilerini dijital imzalı JSON nesnesi olarak güvenli biçimde taşıyan standart belirteçtir.",
+    "ornek": "Giriş yapan yöneticinin sonraki API isteklerinde Authorization başlığıyla kimliğini doğrulaması."
+  },
+  {
+    "id": 25,
+    "terim": "Veritabanı Göçü",
+    "ingilizce": "Database Migration",
+    "hafta": 11,
+    "tanim": "Veritabanı tablo ve sütun yapısındaki değişikliklerin sürüm kontrollü betikler hâlinde tanımlanıp farklı ortamlara tutarlı biçimde uygulanmasıdır.",
+    "ornek": "Kavramlar tablosuna yeni bir kaynak alanı ekleyen değişiklik dosyasını çalıştırmak."
   }
 ]
