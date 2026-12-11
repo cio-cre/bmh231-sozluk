@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Veritabanı tablo ve sütun yapısındaki değişikliklerin sürüm kontrollü betikler hâlinde tanımlanıp farklı ortamlara tutarlı biçimde uygulanmasıdır.",
     "ornek": "Kavramlar tablosuna yeni bir kaynak alanı ekleyen değişiklik dosyasını çalıştırmak."
+  },
+  {
+    "id": 26,
+    "terim": "Ortam Değişkeni",
+    "ingilizce": "Environment Variable",
+    "hafta": 12,
+    "tanim": "Veritabanı bağlantı dizesi veya API anahtarı gibi ortama göre değişen veya gizli tutulması gereken ayarların kaynak kod dışında sistem ortamında saklanmasıdır.",
+    "ornek": "Veritabanı şifresini koda yazmak yerine .env dosyası veya sunucu ortam değişkeninden okumak."
+  },
+  {
+    "id": 27,
+    "terim": "Önbellekleme",
+    "ingilizce": "Caching",
+    "hafta": 12,
+    "tanim": "Sık erişilen veya pahalı hesaplanan verilerin sonraki isteklerde daha hızlı sunulmak üzere geçici ve hızlı bir katmanda saklanması yöntemidir.",
+    "ornek": "Sık sorgulanan kavram listesini bellekte veya HTTP önbelleğinde tutarak sunucu yükünü azaltmak."
+  },
+  {
+    "id": 28,
+    "terim": "CORS",
+    "ingilizce": "Cross-Origin Resource Sharing",
+    "hafta": 12,
+    "tanim": "Bir kökendeki (alan adı, protokol veya port) web uygulamasının farklı bir kökende bulunan kaynağa erişip erişemeyeceğini HTTP başlıklarıyla denetleyen tarayıcı güvenlik mekanizmasıdır.",
+    "ornek": "Farklı bir alan adında çalışan ön yüzün API sunucusundan veri çekebilmesi için Access-Control-Allow-Origin başlığının ayarlanması."
+  },
+  {
+    "id": 29,
+    "terim": "CI/CD",
+    "ingilizce": "Continuous Integration / Continuous Deployment",
+    "hafta": 12,
+    "tanim": "Kod değişikliklerinin depoya her gönderildiğinde otomatik test ve derleme süreçlerinden geçirilip güvenli biçimde yayına alınmasını sağlayan otomasyon yaklaşımıdır.",
+    "ornek": "main dalına yapılan her commit sonrasında sitenin otomatik olarak yeniden derlenip yayınlanması."
+  },
+  {
+    "id": 30,
+    "terim": "Rate Limiting",
+    "ingilizce": "Rate Limiting",
+    "hafta": 12,
+    "tanim": "Bir istemcinin belirli bir zaman aralığında sunucuya veya API'ye gönderebileceği istek sayısını sınırlandırarak aşırı yüklenmeyi ve kötüye kullanımı önleyen tekniktir.",
+    "ornek": "Aynı IP adresinden dakikada en fazla 60 istek kabul edilip aşıldığında 429 Too Many Requests yanıtı dönülmesi."
   }
 ]
